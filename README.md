@@ -1,6 +1,20 @@
 # SylvaOS
 
-**SylvaOS** is an automated plant care dashboard by **[@mlaoruk](https://github.com/mlaoruk)**. It pairs soil telemetry and watering controls with 30 FPS browser-based Leaf Vision for houseplants, bonsai, terrariums, and other botanical hobbies.
+**SylvaOS** is an automated plant care dashboard by **[@mlaoruk](https://github.com/mlaoruk)**, **[@Royal-Ibu](https://github.com/Royal-Ibu?tab=repositories)**, KarthikeyaV-26, and MFBAOHCMON. It pairs soil telemetry and watering controls with 30 FPS browser-based Leaf Vision for houseplants, bonsai, terrariums, and other botanical hobbies.
+
+<img width="1024" height="1024" alt="sylvaos logo" src="https://github.com/user-attachments/assets/bbd69746-7b15-413a-a72c-a8a99d7c1a46" />
+
+### Website Homepage
+<img width="1536" height="764" alt="image (2)" src="https://github.com/user-attachments/assets/e6a6388b-9ada-447e-a731-9b42fab4afb4" />
+
+<img width="1905" height="657" alt="image (1)" src="https://github.com/user-attachments/assets/94bcb207-8393-46f7-b2ec-2df54292b0ea" />
+
+### Hardware Schematic
+<img width="494" height="202" alt="Screenshot 2026-12-12 211959" src="https://github.com/user-attachments/assets/c183417b-6549-4532-abae-ad7e3122a18e" />
+
+### V1 Prototype
+<img width="485" height="362" alt="Screenshot 2026-12-12 211303" src="https://github.com/user-attachments/assets/640eeccf-60b0-42cd-ab6b-6c026fbb10f2" />
+
 
 ## Hardware
 
